@@ -1,0 +1,248 @@
+.productPickerWrapper {
+    width: 500px;
+    height:490px;
+    /* border: 2px solid red; */
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0px 2px 6px rgba(0, 0, 0, 0.12);
+    border: 1px solid #cbc9c9;
+    border-radius: 8px;
+    position: relative;
+    top: 100px;
+    background: white;
+}
+
+.pickerHeadingWrapper {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 2px solid #ebe9e9;
+}
+
+.pickerHeading {
+    font-size: 20px;
+    padding: 15px 0px 15px 25px;
+}
+
+.pickercross {
+    width: 25px;
+    height: 25px;
+    font-size: 20px;
+    cursor: pointer;
+    border: none;
+    background: none;
+    border-radius: 5px;
+}
+.pickercross:hover {
+    color:white;
+    background: #d64004;
+}
+
+.searchProduct {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-bottom: 2px solid #ebe9e9;
+    padding: 8px 0px 8px;
+}
+
+.searchProductWrapper {
+    width: 90%;
+    display: flex;
+    align-items: center;
+    border: 2px solid #ebe9e9;
+}
+
+.searchProductWrapper:hover{
+     border: 2px solid #5f9afe;
+     border-radius: 5px;
+}
+
+.search {
+    font-size: 20px;
+    color: #a9a8a8;
+    margin: 0px 8px 0px;
+}
+
+.searchProductInp {
+    padding: 8px;
+    font-size: 14px;
+    border: none;
+    width: 100%;
+    outline:none;
+}
+
+.searchProduct::placeholder {
+    color: #a9a8a8;
+}
+
+.productDetails {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    overflow: scroll;
+    overflow-x: hidden;
+    /* border:2px solid red; */
+ 
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #888;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #777777;
+}
+
+.productVariantsData {
+    width: 100%;
+    /* border: 1px solid green; */
+    display: flex;
+    flex-direction: column;
+}
+
+.productData {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    border-bottom: 2px solid #ebe9e9;
+    padding: 10px 25px;
+    /* border:2px solid red; */
+}
+
+.fillPicture{
+    width:30px;
+    height:30px;
+    color:#c3c0c0;
+    margin: 0px 15px;
+}
+
+.productcheckBox {
+    width: 20px;
+    height: 20px;
+}
+
+input[type=checkbox] {
+    accent-color: #058261;
+}
+
+img {
+    width: 40px;
+    height: 40px;
+    /* border: 1px solid red; */
+    margin: 0px 15px;
+    object-fit:contain;
+}
+
+.productName{
+    font-size: 14px;
+}
+
+.variantsData {
+    width: 100%;
+    border-bottom: 2px solid #ebe9e9;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 25px 10px 60px;
+}
+
+.variantsDataTop {
+    width: 40%;
+    /* border:1px solid red; */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.variantcheckBox {
+    width: 25px;
+    height: 25px;
+}
+
+.variantDetails{
+    width:100%;
+    margin-left:20px;
+    font-size: 14px;
+    /* border:2px solid red; */
+}
+
+.variantsDataBottom {
+    width: 30%;
+    display: flex;
+    justify-content: space-between;
+    /* border:2px solid red; */
+}
+
+.amt, .available{
+    font-size: 14px;
+}
+
+.productPickerOptions {
+    width: 100%;
+    /* border: 1px solid red; */
+    display: flex;
+    align-items: center;
+    padding: 10px 25px;
+    justify-content: space-between;
+}
+
+.productPickerOptionsTop {
+    width: 30%;
+    /* border: 2px solid green; */
+}
+
+.productPickerOptionsBottom {
+    width: 45%;
+    display: flex;
+    justify-content: space-between;
+    /* border: 2px solid green; */
+}
+
+.cancelBtn {
+    padding: 8px 25px 8px;
+    border: 2px solid #c3c0c0;
+    background-color: #ffffff;
+    color: #787878;
+    font-size: 14px;
+    font-weight: 600;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.cancelBtn:hover{
+    background-color: #d64004;
+    border: 2px solid #d64004;
+    color:#ffffff;
+}
+
+.addBtn {
+    padding: 8px 25px;
+    font-size: 14px;
+    font-weight: 600;
+    background-color: #c3c0c0;
+    border: 1px solid #c3c0c0;
+    color: rgb(128, 127, 127);
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.addBtn.active{
+    border: 1px solid #058261;
+    background: #058261;
+    color: white;
+}
+
+.addBtn:disabled{
+    cursor: not-allowed;
+}
